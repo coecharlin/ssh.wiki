@@ -43,5 +43,3 @@ Agora você pode fazer login do seu computador desktop com Linux utilizando o co
 ```bash
 ssh nomeUsuario@DnsOuIpServidor
 ```
-```bash
-```
